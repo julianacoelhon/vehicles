@@ -2,7 +2,7 @@
 
 # Dashboard de anúncios de venda de carros
 
-Aplicativo web desenvolvido com **Streamlit** e **Plotly Express** para explorar um conjunto de dados de anúncios de venda de carros usados (`vehicles_us.csv`).
+Aplicativo web desenvolvido com **Streamlit** e **Plotly Express** para explorar um conjunto de dados de anúncios de venda de carros usados (`vehicles.csv`).
 
 ## O que o aplicativo faz
 
@@ -13,7 +13,7 @@ Aplicativo web desenvolvido com **Streamlit** e **Plotly Express** para explorar
 
 ## Aplicativo online
 
-Acesse o aplicativo publicado no Render: **https://vehicles-v9su.onrender.com**
+Acesse o aplicativo publicado no Render: **https://vehicles-e560.onrender.com**
 
 > Observação: no plano gratuito do Render, o aplicativo "adormece" após alguns minutos de inatividade. Se a página não carregar de primeira, aguarde um pouco e atualize.
 
