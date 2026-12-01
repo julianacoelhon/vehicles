@@ -13,7 +13,7 @@ Aplicativo web desenvolvido com **Streamlit** e **Plotly Express** para explorar
 
 ## Aplicativo online
 
-Acesse o aplicativo publicado no Render: **https://SEU-APP.onrender.com/**
+Acesse o aplicativo publicado no Render: **https://vehicles-v9su.onrender.com**
 
 > Observação: no plano gratuito do Render, o aplicativo "adormece" após alguns minutos de inatividade. Se a página não carregar de primeira, aguarde um pouco e atualize.
 
